@@ -4,16 +4,16 @@ https://www.klipper3d.org/Eddy_Probe.html
 config entry for eddy probe
 
 2.
-LDC_CALIBRATE_DRIVE_CURRENT CHIP=my_eddy_probe
+LDC_CALIBRATE_DRIVE_CURRENT CHIP=btt_eddy
 
 3.
-PROBE_EDDY_CURRENT_CALIBRATE CHIP=my_eddy_probe
+PROBE_EDDY_CURRENT_CALIBRATE CHIP=btt_eddy
 
 4.
 calibrate x & y offsets
 
 5.
-run PROBE_EDDY_CURRENT_CALIBRATE again
+run PROBE_EDDY_CURRENT_CALIBRATE again if offsets change
 
 6.
 PROBE_EDDY_CURRENT_TAP_CALIBRATE
